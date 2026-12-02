@@ -146,7 +146,6 @@ export default function ReportForm() {
             <div className="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-0.5">02 / Flagged Scam Indicators</div>
             <h2 className="text-base font-bold text-gray-900">Select all patterns present in this listing</h2>
           </div>
-          <span className="text-[10px] font-bold text-orange-600 bg-orange-50 border border-orange-200 px-2 py-0.5 rounded">Target Vectors</span>
         </div>
         <p className="text-xs text-gray-500 mb-4">Select all patterns that apply. Need help? Each indicator links to our threat library.</p>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
