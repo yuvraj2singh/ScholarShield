@@ -79,7 +79,6 @@ export default function ReportForm() {
             <div className="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-0.5">01 / Basic Intelligence</div>
             <h2 className="text-base font-bold text-gray-900">Scholarship or Award Title</h2>
           </div>
-          <span className="text-[10px] font-bold text-red-600 bg-red-50 border border-red-200 px-2 py-0.5 rounded">Threat Dossier</span>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">

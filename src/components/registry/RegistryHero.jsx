@@ -22,21 +22,21 @@ export default function RegistryHero() {
       </div>
 
       {/* Title row */}
-      <div className="flex items-start justify-between gap-6 flex-wrap">
-        <div className="flex-1 min-w-0">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight mb-3">
+      <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-5 lg:gap-6">
+        <div className="w-full min-w-0 lg:flex-1">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight mb-3 break-words">
             Public Scholarship Verification Registry
           </h1>
           <p className="text-base sm:text-lg text-gray-600 leading-relaxed max-w-3xl">
             ScholarShield autonomously parses educational grant awards, endowment announcements, and sponsored stipends across 18,000+ public domains. Every record is triaged against IRS 501(c)(3) tax filings, official university registrar domains (edu WHOIS lineage), and federal consumer fraud indices to preempt predatory fee extraction and identity harvesting.
           </p>
         </div>
-        <div className="flex gap-3 shrink-0 flex-wrap">
-          <button className="inline-flex items-center gap-2 bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold px-5 py-3 rounded-xl transition-colors shadow-sm">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:flex gap-3 w-full lg:w-auto lg:shrink-0">
+          <button className="inline-flex items-center justify-center gap-2 w-full lg:w-auto bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold px-5 py-3 rounded-xl transition-colors shadow-sm">
             <Shield size={16} strokeWidth={2.5} />
             <span>Request Expedited Audit</span>
           </button>
-          <button className="inline-flex items-center gap-2 border border-gray-300 hover:border-gray-400 text-gray-800 text-sm font-semibold px-4 py-3 rounded-xl transition-colors bg-white shadow-sm">
+          <button className="inline-flex items-center justify-center gap-2 w-full lg:w-auto border border-gray-300 hover:border-gray-400 text-gray-800 text-sm font-semibold px-4 py-3 rounded-xl transition-colors bg-white shadow-sm">
             <Download size={15} />
             <span>Export Registry CSV</span>
           </button>
